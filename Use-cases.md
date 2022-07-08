@@ -1,3 +1,4 @@
+# Usage
 Two modes are proposed: (i) Single-use for processing one MRI scan at a time with the possibility to view and interact with the results, and (ii) Batch-mode for processing multiple MRI scans in a row, without any vizualisation.
 
 For the single use case:
@@ -7,3 +8,10 @@ For the single use case:
   3) (OPTIONAL) Click 'Input segmentation' to choose a tumor segmentation mask file, if nothing is provided the internal model with generate the segmentation automatically.  
   4) Select the tumor type from the drop-down menu, supported types are: (i) High-Grade Glioma (glioblastoma), (ii) Low-Grade Glioma, (iii) Meningioma, and (iv) Metastasis.
   5) Click 'Run segmentation' to generate the brain tumor mask, or 'Run standard reporting' to perform the full analysis. The human-readable version of the results will be displayed directly in the interface.  
+
+# Generated results  
+  The output folder is populated automatically with the following:  
+    * The diagnosis results in human-readable text (report.txt) and Excel-ready format (report.csv).  
+    * The automatic segmentation masks of the brain and the tumor in the original patient space (input_brain_mask.nii.gz and input_tumor_mask.nii.gz).  
+    * The cortical structures mask in original patient space for the different atlases used.  
+    * The input volume and tumor segmentation mask in MNI space in the sub-directory named \'registration\'.
