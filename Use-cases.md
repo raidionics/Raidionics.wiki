@@ -11,7 +11,7 @@ For the single use case:
   4) Select the tumor type from the drop-down menu, supported types are: (i) High-Grade Glioma (glioblastoma), (ii) Low-Grade Glioma, (iii) Meningioma, and (iv) Metastasis.
   5) Click 'Run segmentation' to generate the brain tumor mask, or 'Run standard reporting' to perform the full analysis. The human-readable version of the results will be displayed directly in the interface.  
 
-# Generated results  
+## Generated results  
   The output folder is populated automatically with the following:  
     * The diagnosis results in human-readable text (report.txt) and Excel-ready format (report.csv).  
     * The automatic segmentation masks of the brain and the tumor in the original patient space (input_brain_mask.nii.gz and input_tumor_mask.nii.gz).  
@@ -19,3 +19,6 @@ For the single use case:
     * The input volume and tumor segmentation mask in MNI space in the sub-directory named \'registration\'.
 
 # Version 1.1  
+## Usage
+
+## Generated results
