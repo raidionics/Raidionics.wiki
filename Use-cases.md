@@ -1,4 +1,6 @@
-# Usage
+# Version 1.0  
+
+## Usage
 Two modes are proposed: (i) Single-use for processing one MRI scan at a time with the possibility to view and interact with the results, and (ii) Batch-mode for processing multiple MRI scans in a row, without any vizualisation.
 
 For the single use case:
@@ -15,3 +17,5 @@ For the single use case:
     * The automatic segmentation masks of the brain and the tumor in the original patient space (input_brain_mask.nii.gz and input_tumor_mask.nii.gz).  
     * The cortical structures mask in original patient space for the different atlases used.  
     * The input volume and tumor segmentation mask in MNI space in the sub-directory named \'registration\'.
+
+# Version 1.1  
