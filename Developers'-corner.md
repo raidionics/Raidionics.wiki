@@ -1,6 +1,7 @@
-# Source code usage
+# Version 1.0  
+## Source code usage
 
-### 3.1 Installation
+### 1. Installation
 Use the requirements.txt file to create a virtual environment with the required libraries.
 ```
 virtualenv -p python3 venv  
@@ -9,7 +10,7 @@ pip install -r requirements.txt
 deactivate  
 ```
 
-### 3.2 Usage
+### 2. CLI usage
 The command line input parameters are:
 * -g [--use_gui]: Must be set to 0 to disable the gui, otherwise 1.
 * -i [--input_filename]: Complete path to the MRI volume to process.
@@ -26,7 +27,8 @@ python main.py -g 0 -i /path/to/volume/T1.nii.gz -o /path/to/output/ -d 0 -t seg
 deactivate
 ```
 
-# Notes
+# Version 1.0
+## Notes
 Including the rads/seg backend the first time.
 But how to setup the global virtualenv? No recursive pip install setup.py across submodules
 
