@@ -5,8 +5,8 @@ Raidionics is a software for automatic and reproducible brain tumor segmentation
 Simply visit the [Releases section](https://github.com/dbouget/Raidionics/releases) and download the installer for your Operating System.
 
 ## Advanced sections
-* Tumor segmentation
-* Features computation and clinical reporting
-* Use-cases
-* FAQ
+* [Tumor segmentation](https://github.com/dbouget/Raidionics/wiki/Tumor-segmentation)
+* [Features computation and clinical reporting](https://github.com/dbouget/Raidionics/wiki/Features-computation-and-clinical-reporting)
+* [Use-cases](https://github.com/dbouget/Raidionics/wiki/Use-cases)
+* [FAQ](https://github.com/dbouget/Raidionics/wiki/Frequently-Asked-Questions-(FAQ))
 * Tutorials
