@@ -1,7 +1,3 @@
-# Home
-
-***
-
 ## What is Raidionics?
 Raidionics is a software for automatic and reproducible brain tumor segmentation and clinical reporting over MRI scans. At the moment, four of the main tumor types are included: glioblastomas, diffuse lower-grade gliomas, meningiomas, and metastases.
 
