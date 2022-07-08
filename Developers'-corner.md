@@ -27,7 +27,7 @@ python main.py -g 0 -i /path/to/volume/T1.nii.gz -o /path/to/output/ -d 0 -t seg
 deactivate
 ```
 
-# Version 1.0
+# Version 1.1  
 ## Notes
 Including the rads/seg backend the first time.
 But how to setup the global virtualenv? No recursive pip install setup.py across submodules
