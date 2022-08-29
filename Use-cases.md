@@ -1,3 +1,13 @@
+<details open>
+<summary>
+
+# Version 1.1  </summary>
+## Usage
+
+## Generated results
+
+</details>
+
 <details>
 <summary>
 
@@ -21,11 +31,3 @@ For the single use case:
     * The cortical structures mask in original patient space for the different atlases used.  
     * The input volume and tumor segmentation mask in MNI space in the sub-directory named \'registration\'.
 </details>
-
-<details>
-<summary>
-
-# Version 1.1  </summary>
-## Usage
-
-## Generated results
