@@ -9,4 +9,4 @@ Simply visit the [Releases section](https://github.com/dbouget/Raidionics/releas
 * [Features computation and clinical reporting](https://github.com/dbouget/Raidionics/wiki/Features-computation-and-clinical-reporting)
 * [Use-cases](https://github.com/dbouget/Raidionics/wiki/Use-cases)
 * [FAQ](https://github.com/dbouget/Raidionics/wiki/Frequently-Asked-Questions-(FAQ))
-* Tutorials
+* [Tutorials](https://github.com/dbouget/Raidionics/wiki/Tutorials)
