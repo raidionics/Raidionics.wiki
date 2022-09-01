@@ -1,3 +1,6 @@
+In the following, several videos are available (hosted on Youtube) to illustrate the different ways to interact with the software. In order to run tests, example data can be downloaded directly from Raidionics by clicking _'File > Download test data'_.
+
+
 <details open>
 <summary>
 
