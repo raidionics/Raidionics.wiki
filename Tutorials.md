@@ -14,7 +14,7 @@ The three different data loading possibilities are featured in the below video i
 
 [<img src="https://user-images.githubusercontent.com/24223628/187455438-055a0bea-77e6-4488-ae17-18227fbd6d64.png" width="45%">](https://youtu.be/kU_Mt5tUGTA) &emsp; [<img src="https://user-images.githubusercontent.com/24223628/187458262-50a9a36e-2811-4a9f-9f5e-87b4a67af4c0.png" width="45%">](https://youtu.be/RURrChx_hfk)  
 
-&emsp; &emsp; &emsp; &emsp; &emsp; Tumor segmentation &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; Clinical reporting (RADS)
+&emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; Tumor segmentation &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; Clinical reporting (RADS)
 
 </details>
 
