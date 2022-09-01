@@ -12,6 +12,15 @@ To process a handful of patients, either to generate the tumor segmentation or t
 ## 2. Study/batch mode
 To load a collection/cohort of patients (e.g., as part of a study), and process all of them sequentially.
 
+### 2.1. Data loading
+Several possibilities are currently available, linked to the following four buttons available in the GUI: Single, Cohort, Single DICOM, Cohort DICOM. In the DICOM cases, all possible MRI scans will be extracted from the folder.  
+:warning: The user will then be required to manually set the proper MRI sequence tags for each loaded MRI scan, or remove unwanted scans.  
+  
+  * Single: the selected folder location contains multiple volume files (e.g., nifti, nrrd) corresponding to the same patient.  
+  * Single DICOM: the selected folder location points to a root DICOM folder for a singular patient. The folder can contain only the DICOM files corresponding to a single MRI volume, but also multiple investigations.  
+  * Cohort: the selected folder location contains: (i) a collection of sub-folders where each sub-folder corresponds to a singular patient and can contain multiple volume files, or (ii) a collection of volume files whereby each corresponds to a singular patient.  
+  * Cohort DICOM: the selected folder location points to a folder containing multiple sub-folders, each sub-folder corresponding to a DICOM folder for a singular patient.  
+
 </details>
 
 <details>
