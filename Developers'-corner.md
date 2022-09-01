@@ -1,4 +1,27 @@
-# Version 1.0  
+<details open>
+<summary>
+
+# Version 1.1  </summary>
+## Notes
+
+For updating Raidionics after backend update, performing a git pull inside raidionics_rads_lib/ is necessary.
+```
+pip install -e git+https://github.com/dbouget/raidionics_rads_lib.git@master#egg=raidionicsrads
+pip install -e git+https://github.com/dbouget/raidionics_seg_lib.git@master#egg=raidionicsseg
+```
+
+Including the rads/seg backend the first time in a new project.
+```
+git submodule add -b submodule_seg https://github.com/dbouget/raidionics_rads_lib.git
+git submodule update --init --recursive
+```
+
+</details>
+
+<details>
+<summary>
+
+# Version 1.0  </summary>
 ## Source code usage
 
 ### 1. Installation
@@ -27,18 +50,4 @@ python main.py -g 0 -i /path/to/volume/T1.nii.gz -o /path/to/output/ -d 0 -t seg
 deactivate
 ```
 
-# Version 1.1  
-## Notes
-Including the rads/seg backend the first time.
-But how to setup the global virtualenv? No recursive pip install setup.py across submodules
-
-```
-git submodule add -b submodule_seg https://github.com/dbouget/raidionics_rads_lib.git
-git submodule update --init --recursive
-```
-
-For updating Raidionics after backend update, might have to git checkout master in head submodule before pulling...
-```
-pip install -e git+https://github.com/dbouget/raidionics_rads_lib.git@master#egg=raidionicsrads
-pip install -e git+https://github.com/dbouget/raidionics_seg_lib.git@master#egg=raidionicsseg
-```
+</details>
