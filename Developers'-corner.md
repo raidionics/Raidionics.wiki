@@ -4,6 +4,11 @@
 # Version 1.1  </summary>
 ## Notes
 
+For starting contributing, the submodules must also be cloned.
+```
+git clone ... --recurse-submodules (<path>)
+```
+
 For updating Raidionics after backend update, performing a git pull inside raidionics_rads_lib/ is necessary.
 ```
 pip install -e git+https://github.com/dbouget/raidionics_rads_lib.git@master#egg=raidionicsrads
