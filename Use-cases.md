@@ -5,9 +5,11 @@
 
 ## 1. Single patient
 To process a handful of patients, either to generate the tumor segmentation or the complete clinical report, and interact with the results.
-- Make sure the proper MRI sequence type is filled in correctly for each MRI series in the right-hand panel. The FLAIR MRI scan will be used when processing a diffuse lower-grade glioma while the contrast-enhanced T1-weighted MRI scan (T1-CE) will be used for the other tumor types.
+- Make sure the proper MRI sequence type is filled in correctly for each MRI series in the right-hand panel. The FLAIR MRI scan will be used when processing a diffuse lower-grade glioma while the contrast-enhanced T1-weighted MRI scan (T1-CE) will be used for the other tumor types.  
+:warning: If multiple MRI scans for the same sequence type are loaded, the first one will be used automatically to compute the results.
 - During processing, the right-hand panel shows the progress and the remaining amount of steps yet to perform.
-- Upon process completion, all results are stored in the patient folder automatically (indicated by the folder location) and are displayed.
+- Upon process completion, all results are stored in the patient folder automatically (indicated by the folder location) and are populated inside the right-hand panel.  
+:heavy_exclamation_mark: By default the central GUI is reset upon process completion, so the automatic segmentations/results generated are not directly displayed. You must navigate the _Annotations_ and _Structures_ sections of the right-hand panel and toggle the masks you are willing to view (only the results associated with the displayed MRI Series are listed).
 
 ## 2. Study/batch mode
 To load a collection/cohort of patients (e.g., as part of a study), and process all of them sequentially.
