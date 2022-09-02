@@ -9,7 +9,7 @@ In the following, several videos are available (hosted on Youtube) to illustrate
 # Data loading </summary>
 The three different data loading possibilities are featured in the below video in the corresponding order: from raw files (e.g., nifti), from a pre-existing Raidionics file, or from a DICOM folder.
 
-[<img src="https://user-images.githubusercontent.com/29090665/188082261-d3c39864-c076-4341-9bc8-de683455d1b8.png" width="50%">]
+[<img src="https://user-images.githubusercontent.com/29090665/188082261-d3c39864-c076-4341-9bc8-de683455d1b8.png" width="50%">](https://youtu.be/xsOtx1U02Jk)
 </details>
 
 <details open>
