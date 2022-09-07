@@ -28,6 +28,6 @@ The three different data loading possibilities are featured in the below video i
 
 # Study/batch mode processing </summary>
 
-Coming soon.
+[<img src="https://user-images.githubusercontent.com/24223628/188845824-c6537132-b188-4dfc-a3f0-8483e0512beb.png" width="50%">](https://youtu.be/_k86YrygnkA)
 
 </details>
