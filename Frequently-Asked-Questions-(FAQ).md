@@ -1,3 +1,6 @@
 ## 1. The software crashes when clicking on run segmentation or run reporting.
-- Check the specifications of your processor to see if AVX instructions are supported (x86 architecture). The current TensorFlow library used as backend requires AVX instructions.
-- Note that Raidionics is not compatible with mac computers using **M1 CPUs**. Only the very newest mac computers have M1 CPUs, which means that this is likely not your issue. It might just be that your CPU does not support AVX.
+- If you are running Raidionics on macOS, make sure you have installed the proper version of the software. The installer with a name trailing _macOS.pkg_ will run on regular mac computers, while the installer with a name trailing _macOS_arm.pkg_ is meant to be used on mac computers with an M1 chip CPU.
+
+## 2. The segmentation process finishes quickly and no segmentation is produced.
+- The information available in the _Logs_ window might provide an explanation to an unsuccessful segmentation attempt, which can be found in the top menu-bar, under _Settings > Logs_ (alternatively using the `CTRL + L` shortcut).
+- A purge of the models can be attempted to trigger a re-download. Simply open the _Settings_ panel (`CTRL + P` shortcut), in _System settings_ click the _Models purge_ option (with a trash bin icon).
