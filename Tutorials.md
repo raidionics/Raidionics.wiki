@@ -26,6 +26,14 @@ The three different data loading possibilities are featured in the below video i
 <details>
 <summary>
 
+# Postoperative tumor segmentation </summary>
+[<img src="https://github.com/raidionics/Raidionics/assets/24223628/0399fdb2-47fa-481d-918f-6c30634d8fec" width="45%">](https://youtu.be/q82urUBnrSQ)
+
+</details>
+
+<details>
+<summary>
+
 # Study/batch mode processing </summary>
 
 [<img src="https://user-images.githubusercontent.com/24223628/188845824-c6537132-b188-4dfc-a3f0-8483e0512beb.png" width="50%">](https://youtu.be/_k86YrygnkA)
