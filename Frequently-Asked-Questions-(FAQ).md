@@ -1,3 +1,11 @@
+## 0. Verification test
+- As an initial test to verify that Raidionics works properly on your computer, and before trying using your own data, the following should be performed.
+1. Download the provided test data, available through the Raidionics GUI under `File > Download test data`, and extract the content.
+2. Load the two MR scans (one contrast-enhanced T1-weighted and one FLAIR) inside Raidionics and run the preoperative segmentation task for a meningioma tumor type. A tutorial video for this use-case can viewed on [Youtube](https://youtu.be/WwMXF_wLgKI).  
+:warning: Make sure the proper MRI sequence type is filled in correctly for each MRI series in the right-hand panel. Here the contrast-enhanced T1-weighted MR scan should be associated with the T1-CE tag, while the FLAIR MR scan should be associated with the FLAIR tag.
+3. Inspect the obtained segmentation masks if the processing succeeded. Otherwise please refer to the below list or visit the [issues](https://github.com/raidionics/Raidionics/issues) to find potential solutions.
+
+
 ## 1. The software crashes when clicking on run segmentation or run reporting.
 - If you are running Raidionics on macOS, make sure you have installed the proper version of the software. The installer with a name trailing _macOS.pkg_ will run on regular mac computers, while the installer with a name trailing _macOS_arm.pkg_ is meant to be used on mac computers with an M1 chip CPU.
 
